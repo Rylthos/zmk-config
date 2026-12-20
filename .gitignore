@@ -1,2 +1,5 @@
 
 .zmk/
+.envrc
+.direnv/*
+.dev-bin/*
